@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>CLB Truyền Thông</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+/* ===== RESET + CHUNG ===== */
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:#f4f7fb;
+  color:#333;
+}
+section{padding:60px 20px}
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+h2{
+  color:#1e3c72;
+  margin-bottom:25px;
+}
+.btn{
+  display:inline-block;
+  background:#1e90ff;
+  color:#fff;
+  padding:12px 26px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+}
+/* ===== HEADER / NAV ===== */
+header{
+  background:#fff;
+  box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+nav{
+  max-width:1100px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav b{color:#1e90ff}
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+/* ===== HERO ===== */
+.hero{
+  background:
+   linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+  url("https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEQgZFpfUqLX3-j_n95XRTb-_jZebjGVgACUCMAAoW06VeB4S0xs43iCTgE.jpg");
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+  padding:100px 20px;
+}
+.hero h1 span{color:#ffd65a}
+.hero p{max-width:500px}
+/* ===== GIỚI THIỆU ===== */
+.intro{
+  background:#fff;
+  border-radius:20px;
+  padding:35px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:20px;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+  text-align:center;
+}
+.stat{
+  background:#f4f7fb;
+  padding:20px;
+  border-radius:15px;
+  font-weight:600;
+}
+/* ===== CÁC BAN ===== */
+.grid-3{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.card{
+  padding:25px;
+  border-radius:18px;
+  color:#fff;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+.blue{background:linear-gradient(135deg,#4facfe,#00c6ff)}
+.yellow{background:linear-gradient(135deg,#fbc531,#f39c12)}
+.pink{background:linear-gradient(135deg,#ff9a9e,#fad0c4)}
+.card ul{padding-left:18px}
+/* ===== HOẠT ĐỘNG ===== */
+.activities{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.activity{
+  background:#fff;
+  border-radius:18px;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+  overflow:hidden;
+}
+.activity img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+.activity div{padding:15px}
+/* ===== LIÊN HỆ + ĐĂNG KÝ ===== */
+.contact{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+.box{
+  background:#fff;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+.box h3{color:#1e3c72}
+
+form input, form select{
+  width:100%;
+  padding:12px;
+  margin-bottom:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+form button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:30px;
+  background:#1e90ff;
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+#success{
+  display:none;
+  color:green;
+  font-weight:600;
+  margin-top:10px;
+  text-align:center;
+}
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  .intro,.contact{grid-template-columns:1fr}
+  .grid-3,.activities{grid-template-columns:1fr}
+}
+html{
+  scroll-behavior: smooth;
+}
+.vung {
+   font-family: Arial, sans-serif;
+   font-size: 14px;
+   color: #333;
+}
+
+.vung:hover {
+   font-size: 16px;
+   color: red;
+   font-weight: bold;
+}
+</style>
+</head>
+<body>
+<header>
+ <nav>
+  <b>CLB TRUYỀN THÔNG</b>
+  <div>
+    <a href="#home">Trang chủ</a>
+    <a href="#teams">Ban</a>
+    <a href="#activities">Hoạt động</a>
+    <a href="#contact">Liên hệ</a>
+  </div>
+</nav>
+</header>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <h1 style="text-align: center;">CHÀO MỪNG ĐẾN VỚI <br> <span>CÂU LẠC BỘ TRUYỀN THÔNG TRƯỜNG THPT NGUYỄN TRÂN </span></h1>
+<p> 
+  <i class="fa-solid fa-lightbulb"> </i>
+  Nơi sáng tạo nội dung - Kết nối đam mê - Phát triển kỹ năng
+</p>
+    <a class="btn">Tìm Hiểu Thêm</a>
+  </div>
+</section>
+<!-- GIỚI THIỆU -->
+<section id="intro">
+  <div class="container intro">
+    <div>
+      <h2> Giới thiệu về CLB </h2> <hr>
+     <p style="text-align: justify;"> NTS Media Club là nơi quy tụ những bạn trẻ năng động, sáng tạo và yêu thích lĩnh vực truyền thông – marketing trong trường. CLB hoạt động với mục tiêu lan tỏa hình ảnh, thông tin và các sự kiện của trường một cách chuyên nghiệp, hấp dẫn và gần gũi với học sinh.</p> <br>
+	 <p style="text-align: justify;"> CLB Truyền thông là môi trường lý tưởng để các bạn phát huy cá tính, học hỏi kinh nghiệm thực tế và tạo ra những sản phẩm sáng tạo mang dấu ấn riêng của tuổi trẻ.</p> <br>
+    </div>
+    <div class="stats">
+      <div class="stat">10+<br>Thành viên</div>
+      <div class="stat">3.5K+<br>Người theo dõi</div>
+      <div class="stat">276+<br>Bài viết</div>
+    </div>
+  </div>
+</section>
+<!-- CÁC BAN -->
+<section id="teams">
+  <div class="container">
+    <h2>Các Ban Trong CLB</h2>
+    <div class="grid-3">
+      <div class="card yellow">
+       <h3><i class="fa-solid fa-bullhorn"></i> Ban Truyền Thông</h3>
+  <ul>
+       <li><i class="fa-solid fa-camera"></i> Chụp ảnh, quay video</li>
+       <li><i class="fa-solid fa-share-nodes"></i> Quản lý mạng xã hội</li>
+       <li><i class="fa-solid fa-newspaper"></i> Đưa tin sự kiện</li>
+  </ul>
+      </div>
+      <div class="card blue">
+       <h3><i class="fa-solid fa-pen-nib"></i> Ban Write</h3>
+  <ul>
+       <li><i class="fa-solid fa-pen"></i> Viết bài, biên tập</li>
+       <li><i class="fa-solid fa-microphone"></i> Phỏng vấn</li>
+       <li><i class="fa-solid fa-globe"></i> Quản lý website</li>
+  </ul>
+      </div>
+      <div class="card pink">
+       <h3><i class="fa-solid fa-palette"></i> Ban Design</h3>
+  <ul>
+       <li><i class="fa-solid fa-image"></i> Thiết kế poster</li>
+       <li><i class="fa-solid fa-layer-group"></i> Banner, ấn phẩm</li>
+       <li><i class="fa-solid fa-id-badge"></i> Nhận diện CLB</li>
+  </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<p><a href="tv.html">Tìm hiểu thêm</a></p>
+<!-- HOẠT ĐỘNG -->
+<section id="activities">
+  <div class="container">
+    <h2>Hoạt Động Nổi Bật</h2>
+    <div class="activities">
+      <div class="activity">
+        <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEQjkhpfY8cnl_WB9OE4rABmuuVbrUofAACNDAAAoW06VdyiDhYi8wEgjgE.jpg">
+        <div><b>Tổ Chức Sự Kiện</b></div>
+      </div>
+      <div class="activity">
+        <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEQjtVpfZZI-qZqkJXcdj8_anbmqIMBkAAC0jAAAoW06VfZu9-CwjJOtDgE.jpg">
+        <div><b>Tiếp sức mùa thi</b></div>
+      </div>
+      <div class="activity">
+        <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEQjtRpfZZFOOTK7ugbBjs3IG3c20w1wQAC0TAAAoW06Vdf1QLcSYSd5jgE.jpg">
+        <div><b>Cuộc Thi Sáng Tạo</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+<p> <a href="https://www.dropbox.com/scl/fi/h6d3ull6eanixeo9aoui7/hoatdong.html?rlkey=o1qiaduhff7waxxanum0miwkk&st=7dw0nmhc&raw=1"> Tìm hiểu thêm</a></p>
+<!-- LIÊN HỆ -->
+<section id="contact">
+  <div class="container contact">
+    <div class="box">
+      <h3>Liên Hệ</h3>
+      <p>📧 ntsmediaclub@gmail.com</p> 
+      <p>📍 Trường THPT Nguyễn Trân</p>
+	  <p>📧 https://www.facebook.com/share/17yjoHQbrr/</p>
+    </div>
+    <div class="box">
+      <h3>Đăng Ký Tham Gia</h3>
+	  <form id="form">
+        <input type="text" placeholder="Họ và tên" required>
+        <input type="email" placeholder="Email" required>
+        <select required>
+          <option>Chọn ban</option>
+          <option>Ban Truyền Thông</option>
+          <option>Ban Write</option>
+          <option>Ban Design</option>
+        </select>
+        <button>Gửi đăng ký</button>
+      </form>
+      <div id="success">🎉 Đăng ký thành công!</div>
+    </div>
+  </div>
+</section>
+<script>
+document.getElementById("form").addEventListener("submit",function(e){
+  e.preventDefault();
+  document.getElementById("success").style.display="block";
+  this.reset();
+});
+</script>
+</body>
+</html>
